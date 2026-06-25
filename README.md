@@ -11,7 +11,7 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 **B.Tech CS Undergrad** at Jain University, Bengaluru (CGPA **9.025**; Sem 1: 9.05, Sem 2: 9.00)
+- 🎓 **B.Tech CS Undergrad** at Jain University, Bengaluru 
 - 💼 **Currently:** Software Test Engineer Intern @ Wizzybox Private Limited (June 2026–Present)
 - 🌟 **Currently:** Google Student Ambassador @ Google Gemini (May 2026–Present)
 - ⏪ **Past:** Mobile Application Developer Intern @ TAPnex (July 2025–Dec 2025)
